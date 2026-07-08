@@ -188,7 +188,7 @@ cd COLLEGE-Network
 
 ## 👤 Auteur
 
-**Achraf** — Étudiant en réseaux informatiques  
+**Achraf Laghlali** — Étudiant en ingénierie des systems d'information et de communication  
 Simulation réalisée dans le cadre d'un TP — Cisco Packet Tracer 8.2.2
 
 ---
